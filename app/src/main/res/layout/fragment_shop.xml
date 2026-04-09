@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    tools:context=".ui.views.dashboard.ShopFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:ignore="UselessParent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:elevation="@dimen/_2sdp"
+            android:paddingHorizontal="@dimen/_15sdp"
+            android:paddingVertical="@dimen/_12sdp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:fontFamily="sans-serif-black"
+                android:text="Premium Store"
+                android:textColor="#212121"
+                android:textSize="@dimen/_20ssp"
+                tools:ignore="HardcodedText" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/bg_coin_tag"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/_12sdp"
+                android:paddingVertical="@dimen/_5sdp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🪙"
+                    android:textSize="@dimen/_14ssp"
+                    tools:ignore="HardcodedText,TextContrastCheck" />
+
+                <TextView
+                    android:id="@+id/tvTotalCoins"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:fontFamily="sans-serif-black"
+                    android:text="2,500"
+                    android:textColor="#FF9800"
+                    android:textSize="@dimen/_14ssp"
+                    tools:ignore="HardcodedText,TextContrastCheck" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:padding="@dimen/_8sdp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card100"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🪙"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="100 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$0.52"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card250"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="💰"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="250 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$1.02"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card600"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="💳"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="600 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$2.02"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card1000"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="💎"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="1000 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$3.02"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card1500"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🛡️"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="1500 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$4.03"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card2000"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="⭐"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="2000 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$5.04"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card3000"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="👑"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="3000 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$6.04"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card4000"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🎁"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="4000 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$7.04"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card5500"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🔥"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="5500 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$8.04"
+                                tools:ignore="HardcodedText" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card7500"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🚀"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="7500 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$9.04"
+                                tools:ignore="HardcodedText" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card10000"
+                        style="@style/CoinPackCardStyle">
+
+                        <LinearLayout style="@style/CoinPackInnerStyle">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🏰"
+                                android:textSize="@dimen/_35ssp"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackTitleStyle"
+                                android:text="10000 Coins"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                style="@style/CoinPackPriceStyle"
+                                android:text="$10.05"
+                                tools:ignore="HardcodedText" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_30sdp" />
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

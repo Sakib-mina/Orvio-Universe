@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Home"
+        tools:ignore="HardcodedText" />
+
+
+    <item android:id="@+id/taskFragment"
+        android:icon="@drawable/ic_task"
+        android:title="Task"
+        tools:ignore="HardcodedText" />
+
+
+    <item android:id="@+id/habitFragment"
+        android:icon="@drawable/ic_habit"
+        android:title="Habits"
+        tools:ignore="HardcodedText" />
+
+
+    <item android:id="@+id/focusFragment"
+        android:icon="@drawable/ic_focus"
+        android:title="Focus"
+        tools:ignore="HardcodedText" />
+
+
+    <item android:id="@+id/shopFragment"
+        android:icon="@drawable/ic_shop"
+        android:title="Shop"
+        tools:ignore="HardcodedText" />
+
+</menu>

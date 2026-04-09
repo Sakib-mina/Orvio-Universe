@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/_16sdp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="@dimen/_24sdp"
+    app:cardElevation="@dimen/_12sdp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/_20sdp">
+
+        <TextView
+            android:id="@+id/tvNewHabit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:text="New Habit"
+            android:textColor="#1F2937"
+            android:textSize="@dimen/_20ssp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="HardcodedText" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btnClose"
+            android:layout_width="@dimen/_28sdp"
+            android:layout_height="@dimen/_28sdp"
+            app:cardBackgroundColor="#F3F4F6"
+            app:cardCornerRadius="@dimen/_14sdp"
+            app:cardElevation="0dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:layout_width="@dimen/_14sdp"
+                android:layout_height="@dimen/_14sdp"
+                android:layout_gravity="center"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                app:tint="#4B5563"
+                tools:ignore="ContentDescription,ImageContrastCheck" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/labelHabitName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:text="HABIT NAME"
+            android:textColor="#9CA3AF"
+            android:textSize="@dimen/_10ssp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvNewHabit"
+            tools:ignore="HardcodedText,TextContrastCheck" />
+
+        <EditText
+            android:id="@+id/etHabitName"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_48sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Enter habit name..."
+            android:inputType="textCapWords"
+            android:paddingHorizontal="@dimen/_16sdp"
+            android:textColor="#1F2937"
+            android:textColorHint="#9CA3AF"
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintTop_toBottomOf="@id/labelHabitName"
+            tools:ignore="Autofill,HardcodedText,TextContrastCheck,VisualLintTextFieldSize"
+            tools:layout_editor_absoluteX="26dp" />
+
+        <TextView
+            android:id="@+id/labelCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_16sdp"
+            android:text="CHOOSE CATEGORY"
+            android:textColor="#9CA3AF"
+            android:textSize="@dimen/_10ssp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etHabitName"
+            tools:ignore="HardcodedText,TextContrastCheck" />
+
+        <LinearLayout
+            android:id="@+id/categoryGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/labelCategory"
+            tools:ignore="VisualLintBounds">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/catStudy"
+                    style="@style/CategoryCardStyle"
+                    android:layout_marginEnd="@dimen/_4sdp"
+                    android:layout_weight="1"
+                    app:strokeColor="#5851DB"
+                    app:strokeWidth="2dp">
+
+                    <TextView
+                        style="@style/CategoryTextStyle"
+                        android:text="📚 Study"
+                        android:textColor="#5851DB"
+                        tools:ignore="HardcodedText" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/catMeditation"
+                    style="@style/CategoryCardStyle"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/CategoryTextStyle"
+                        android:text="🧘 Meditation"
+                        tools:ignore="HardcodedText" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/catWorkout"
+                    style="@style/CategoryCardStyle"
+                    android:layout_marginEnd="@dimen/_4sdp"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/CategoryTextStyle"
+                        android:text="💪 Workout"
+                        tools:ignore="HardcodedText" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/catWater"
+                    style="@style/CategoryCardStyle"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/CategoryTextStyle"
+                        android:text="💧 Water"
+                        tools:ignore="HardcodedText" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/catReading"
+                    style="@style/CategoryCardStyle"
+                    android:layout_marginEnd="@dimen/_4sdp"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/CategoryTextStyle"
+                        android:text="📖 Reading"
+                        tools:ignore="HardcodedText" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/catSleep"
+                    style="@style/CategoryCardStyle"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/CategoryTextStyle"
+                        android:text="😴 Sleep"
+                        tools:ignore="HardcodedText" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCreateHabit"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_52sdp"
+            android:layout_marginTop="@dimen/_24sdp"
+            android:backgroundTint="#5851DB"
+            android:fontFamily="sans-serif-medium"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="Create Habit"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/_15ssp"
+            app:cornerRadius="@dimen/_16sdp"
+            app:layout_constraintTop_toBottomOf="@id/categoryGrid"
+            tools:ignore="HardcodedText,VisualLintButtonSize,VisualLintBounds" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

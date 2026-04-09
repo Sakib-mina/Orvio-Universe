@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/_10sdp"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvDayName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SUN"
+        android:textColor="#A1A4B2"
+        android:textSize="@dimen/_9ssp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText,TextContrastCheck" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/dayCard"
+        android:layout_width="@dimen/_38sdp"
+        android:layout_height="@dimen/_38sdp"
+        android:layout_marginTop="@dimen/_6sdp"
+        app:cardBackgroundColor="#F8F9FF"
+        app:cardCornerRadius="@dimen/_19sdp"
+        app:cardElevation="0dp">
+
+        <TextView
+            android:id="@+id/tvDayNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="#2E3A59"
+            android:textSize="@dimen/_12ssp"
+            android:textStyle="bold"
+            tools:text="1" />
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

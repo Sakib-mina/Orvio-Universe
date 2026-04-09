@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Orvio Universe</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="default_web_client_id">979316105993-744fthtp818r1joqtfjs9iog6nl3skln.apps.googleusercontent.com</string>
+</resources>
